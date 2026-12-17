@@ -1,0 +1,5 @@
+{
+  "name": "Russisches TV",
+  "version": "1.0.0",
+  "parameter": "content:http://msx.benzac.de/services/m3u.php?type=video&url=https%3A%2F%2Fiptv-org.github.io%2Fiptv%2Fcountries%2Fru.m3u"
+}
